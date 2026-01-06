@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Busana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">BusanaKu</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Produk</a></li>
+      <li><a href="#">Chatbot</a></li>
+      <li><a href="#">Kontak</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- Cards Produk -->
+  <section class="cards">
+    <div class="card" onclick="alert('Kemeja Coklat dipilih')">
+      <h3>Kemeja Coklat</h3>
+      <p>Rp 150.000</p>
+    </div>
+    <div class="card" onclick="alert('Dress Elegan dipilih')">
+      <h3>Dress Elegan</h3>
+      <p>Rp 250.000</p>
+    </div>
+    <div class="card" onclick="alert('Jaket Casual dipilih')">
+      <h3>Jaket Casual</h3>
+      <p>Rp 200.000</p>
+    </div>
+    <div class="card" onclick="alert('Kaos Basic dipilih')">
+      <h3>Kaos Basic</h3>
+      <p>Rp 100.000</p>
+    </div>
+    <div class="card" onclick="alert('Celana Panjang dipilih')">
+      <h3>Celana Panjang</h3>
+      <p>Rp 180.000</p>
+    </div>
+  </section>
+
+  <!-- Chatbot -->
+  <section class="chatbot">
+    <h2>Chatbot Toko Busana</h2>
+    <div class="chat-box" id="chatBox"></div>
+    <input type="text" id="userInput" placeholder="Ketik pesan..." />
+    <button onclick="sendMessage()">Kirim</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
